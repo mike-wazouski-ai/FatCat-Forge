@@ -1,0 +1,21 @@
+schema_version = "2.0.0"
+
+id = "fatcat_forge"
+version = "2.0.0"
+name = "FatCat Forge"
+tagline = "Tools for easy create and export low-poly game assets"
+maintainer = "FatCat"
+type = "add-on"
+website = "https://github.com/mike-wazouski-ai"
+
+
+tags = ["3D View", "Object", "UV", "Mesh", "Import-Export", "Modeling"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "Export FBX/OBJ/GLTF to disk"
